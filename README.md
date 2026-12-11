@@ -285,3 +285,9 @@ GNU General Public License v3.0 or later.
 See [LICENSE](https://www.gnu.org/licenses/gpl-3.0.txt) to see the full text.
 
 
+
+## 検証ハーネス
+
+Python構文チェックは既存マトリックスの上限に合わせてPython 3.8の文法で、プラグインと単体テストを読み取ります。互換性を含む従来のsanityテストは、Shippableと同じ環境で `bash scripts/verify.sh legacy-sanity` を実行します。
+
+`bash scripts/verify.sh syntax` で既存の検証を実行し、SHA、実行コマンド、終了コードを確認できます。利用できるプロファイルは `syntax`, `legacy-sanity` です。CIと同じく対象コミットを固定する場合は最後の引数に完全なSHAを渡します。
